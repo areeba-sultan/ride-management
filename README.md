@@ -1,5 +1,5 @@
 # 🚗 Ride Management System
-A console-based Ride Management System built in **C++** using a **Singly Linked List** data structure data.
+A console-based Ride Management System built in **C++** using a **Singly Linked List** data structure.
 
 ---
 
